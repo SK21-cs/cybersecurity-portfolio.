@@ -22,6 +22,8 @@ parameterised queries throughout. Includes the source, schema and design report.
 
 - CompTIA Security+
 - TryHackMe and Hack The Box learning paths
+- several cybersecurity projects
+- homelab
 
 ## Contact
 
