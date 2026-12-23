@@ -59,5 +59,5 @@ I also learned to justify every control rather than applying everything availabl
 
 ## Files
 
-- `sahibpreet_kang_16894611.pkt` — the Packet Tracer file
-- `Sahibpreet_Kang_Dual_Site_Network_Design_Report.pdf` — full design report with IP addressing scheme and appendices
+- `sahibpreet kang.pkt` — the Packet Tracer file
+- `sahibpreet_kang_report.pdf` — full design report with IP addressing scheme and appendices
