@@ -1,4 +1,4 @@
-# Sahibpreet Kang — Cybersecurity Portfolio
+# Sahibpreet Kang — Cybersecurity Portfolio "© 2026 Sahibpreet Kang. All rights reserved."
 
 First-year BSc (Hons) Ethical Hacking and Cybersecurity student at Coventry University,
 working towards CompTIA Security+ and interested in cybersecurity.
