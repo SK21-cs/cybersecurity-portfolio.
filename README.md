@@ -27,6 +27,6 @@ parameterised queries throughout. Includes the source, schema and design report.
 
 ## Contact
 
-[sahibpreetkang04@gmail.com] 
+sahibpreetkang04@gmail.com
 
 © 2026 Sahibpreet Kang. All rights reserved.
