@@ -1,6 +1,6 @@
 # Sahibpreet Kang — Cybersecurity Portfolio
 
-First-year BSc (Hons) Ethical Hacking and Cybersecurity student at Coventry University,
+ BSc (Hons) Ethical Hacking and Cybersecurity student at Coventry University,
 working towards CompTIA Security+ and interested in cybersecurity.
 
 This repository holds my completed projects — the working artefacts alongside the
